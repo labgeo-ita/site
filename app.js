@@ -1,4 +1,4 @@
-/* LabGeo-ITA — renderização da interface a partir de data.js */
+﻿/* LabGeo-ITA — renderização da interface a partir de data.js */
 
 const UI = {
   pt: {
@@ -7,17 +7,20 @@ const UI = {
     btn_research: "Nossas Pesquisas", btn_collab: "Colaborar Conosco",
     research_title: "Linhas de Pesquisa", research_subtitle: "Clique em uma linha para ver pesquisadores, projetos e artigos associados",
     proj_title: "Projetos & Financiamento", proj_ongoing: "Em Andamento", proj_finished: "Finalizados",
-    team_title: "Nossa Equipe", title_researchers: "Pesquisadores Associados", title_students: "Doutorandos & Mestrandos",
-    title_tech: "Apoio Técnico", title_collaborators: "Rede de Colaboração Acadêmica", title_alumni: "Alumni (Ex-Alunos)",
-    alumni_doctors: "Doutores & Mestres", alumni_grad: "Graduados (Engenharia Civil-Aeronáutica)",
+    team_title: "Nossa Equipe", title_researchers: "Pesquisadores Associados", title_students: "Doutorandos & Mestres",
+    title_tech: "Apoio Técnico", title_undergrads: "Graduandos (TCC em Andamento)",
+    title_collaborators: "Rede de Colaboração Acadêmica", title_alumni: "Alumni (Ex-Alunos)",
+    alumni_doctors: "Pós-Graduação (Doutorado, Mestrado & Especialização)", alumni_grad: "Graduação (TCC, IC & Outras Orientações)",
     team_hint: "Clique em uma pessoa para ver artigos, linhas de pesquisa e projetos",
-    pubs_title: "Publicações Selecionadas", tab_journal: "Artigos em Periódicos", tab_book: "Livros & Capítulos",
-    tab_conference: "Anais de Congressos", tab_technical: "Trabalhos Técnicos",
-    empty_book: "Nenhum capítulo listado ainda.", empty_conference: "Lista de congressos em breve.", empty_technical: "Relatórios técnicos em breve.",
-    view_more: "Ver lista completa no Google Scholar →",
+    logo_placeholder: "Logo a preencher",
+    pubs_title: "Publicações Selecionadas",
+    tab_scientific: "Trabalhos Científicos", tab_technical: "Trabalhos Técnicos",
+    kind_journal: "Revista", kind_conference: "Evento", kind_chapter: "Capítulo", kind_technical: "Técnico",
+    empty_scientific: "Nenhum trabalho científico listado ainda.", empty_technical: "Relatórios e trabalhos técnicos em breve.",
+    view_more: "Ver lista completa no ResearchGate →",
     modal_title: "Colaborar Conosco", modal_desc: "Selecione uma opção para entrar em contato:", btn_email_send: "Enviar E-mail", btn_selection_process: "Processo Seletivo ITA",
     footer_a: "Desenvolvido para fins de pesquisa científica.", footer_b: "Instituto Tecnológico de Aeronáutica (ITA)",
-    d_lines: "Linhas de pesquisa", d_projects: "Projetos", d_pubs: "Artigos", d_people: "Pesquisadores", d_focus: "Foco atual",
+    d_lines: "Linhas de pesquisa", d_projects: "Projetos", d_pubs: "Publicações", d_people: "Pesquisadores", d_focus: "Foco atual",
     d_back: "Voltar", d_close: "Fechar", access: "Acessar Artigo", no_link: "Link a preencher", lattes: "Lattes",
     empty_pubs: "Nenhum artigo cadastrado ainda — a preencher (Lattes).", empty_projects: "Nenhum projeto associado ainda — a preencher.",
     empty_people: "Nenhum pesquisador associado ainda — a preencher.", empty_lines: "Nenhuma linha associada ainda — a preencher.",
@@ -29,17 +32,20 @@ const UI = {
     btn_research: "Our Research", btn_collab: "Collaborate",
     research_title: "Research Lines", research_subtitle: "Click a line to see associated researchers, projects and papers",
     proj_title: "Projects & Funding", proj_ongoing: "Ongoing", proj_finished: "Finished",
-    team_title: "Our Team", title_researchers: "Associated Researchers", title_students: "PhD & MSc Students",
-    title_tech: "Technical Support", title_collaborators: "Academic Collaboration Network", title_alumni: "Alumni (Former Members)",
-    alumni_doctors: "PhD & MSc", alumni_grad: "Graduates (Civil-Aeronautical Eng.)",
+    team_title: "Our Team", title_researchers: "Associated Researchers", title_students: "PhD & MSc Researchers",
+    title_tech: "Technical Support", title_undergrads: "Undergraduates (Ongoing Thesis)",
+    title_collaborators: "Academic Collaboration Network", title_alumni: "Alumni (Former Members)",
+    alumni_doctors: "Graduate (PhD, MSc & Specialization)", alumni_grad: "Undergraduate (Thesis, Research & Projects)",
     team_hint: "Click a person to see papers, research lines and projects",
-    pubs_title: "Selected Publications", tab_journal: "Journal Papers", tab_book: "Books & Chapters",
-    tab_conference: "Conference Proceedings", tab_technical: "Technical Reports",
-    empty_book: "No chapters listed yet.", empty_conference: "Conference list coming soon.", empty_technical: "Technical reports coming soon.",
-    view_more: "See full list on Google Scholar →",
+    logo_placeholder: "Logo placeholder",
+    pubs_title: "Selected Publications",
+    tab_scientific: "Scientific Works", tab_technical: "Technical Works",
+    kind_journal: "Journal", kind_conference: "Conference", kind_chapter: "Book Chapter", kind_technical: "Technical",
+    empty_scientific: "No scientific works listed yet.", empty_technical: "Technical reports coming soon.",
+    view_more: "See full list on ResearchGate →",
     modal_title: "Collaborate with Us", modal_desc: "Choose an option to contact us:", btn_email_send: "Send Email", btn_selection_process: "ITA Selection Process",
     footer_a: "Developed for scientific research purposes.", footer_b: "Instituto Tecnológico de Aeronáutica (ITA)",
-    d_lines: "Research lines", d_projects: "Projects", d_pubs: "Papers", d_people: "Researchers", d_focus: "Current focus",
+    d_lines: "Research lines", d_projects: "Projects", d_pubs: "Publications", d_people: "Researchers", d_focus: "Current focus",
     d_back: "Back", d_close: "Close", access: "Read Paper", no_link: "Link to be added", lattes: "Lattes",
     empty_pubs: "No papers registered yet — to be filled in (Lattes).", empty_projects: "No associated project yet — to be filled in.",
     empty_people: "No associated researcher yet — to be filled in.", empty_lines: "No associated line yet — to be filled in.",
@@ -48,7 +54,7 @@ const UI = {
 };
 
 let lang = localStorage.getItem("labgeo-lang") || "pt";
-let activeTab = "journal";
+let activeTab = "scientific";
 const stack = []; // histórico do painel lateral: {kind,id}
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -56,11 +62,13 @@ const tr = (k) => UI[lang][k] ?? k;
 const tx = (o) => (o && typeof o === "object" ? o[lang] ?? o.pt : o ?? "");
 const byId = (arr, id) => arr.find((x) => x.id === id);
 const lattesUrl = (id) => `https://lattes.cnpq.br/${id}`;
+const stripTitle = (n) => n.replace(/^(Dr\.|Dra\.|MSc\.|Prof\.)\s*/i, "").trim();
+const sortAlpha = (arr) => [...arr].sort((a, b) => stripTitle(a.name).localeCompare(stripTitle(b.name), "pt-BR", { sensitivity: "base" }));
 const pubsOfPerson = (id) => PUBLICATIONS.filter((p) => p.authors.includes(id));
 const pubsOfLine = (id) => PUBLICATIONS.filter((p) => p.lines.includes(id));
-const peopleOfLine = (id) => PEOPLE.filter((p) => p.lines.includes(id));
+const peopleOfLine = (id) => sortAlpha(PEOPLE.filter((p) => p.lines.includes(id)));
 const projectsOfLine = (id) => PROJECTS.filter((p) => p.lines.includes(id));
-const initials = (n) => n.replace(/^(Dr\.|Dra\.|MSc\.|Prof\.)\s*/i, "").split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
+const initials = (n) => stripTitle(n).split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
 
 /* ---------- peças reutilizáveis ---------- */
 function avatar(p, size = "w-16 h-16") {
@@ -80,8 +88,10 @@ function pubCard(p, compact = false) {
   const link = p.url
     ? `<a href="${p.url}" target="_blank" rel="noopener" class="pub-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> ${tr("access")}</a>`
     : `<span class="pub-link disabled"><i class="fa-solid fa-link-slash"></i> ${tr("no_link")}</span>`;
+  const kind = p.kind || (p.type === "technical" ? "technical" : "journal");
+  const kindLabel = tr("kind_" + kind);
   return `<article class="pub-card ${compact ? "compact" : ""}">
-    <div class="pub-year"><span>${p.year}</span>${p.q1 ? '<em>Q1</em>' : ""}</div>
+    <div class="pub-year"><span>${p.year}</span><em class="kind-${kind}">${kindLabel}</em></div>
     <div class="pub-body">
       <h4>${p.title}</h4>
       <p class="pub-authors">${p.authorsText}</p>
@@ -121,17 +131,23 @@ function personCard(p) {
   const n = pubsOfPerson(p.id).length;
   return `<div class="person-card" role="button" tabindex="0" onclick="openDrawer('person','${p.id}')"
       onkeydown="if(event.key==='Enter')openDrawer('person','${p.id}')">
-    <div class="person-head">${avatar(p, "av-p")}
-      <h4>${p.name}</h4><span class="role">${tx(p.role)}</span>${lattesBtn(p)}</div>
-    <p class="bio">${tx(p.bio)}</p>
-    ${p.focus ? `<div class="focus-box">${tx(p.focus)}</div>` : ""}
-    <div class="person-foot"><span><i class="fa-regular fa-file-lines"></i> ${n}</span>
-      <span class="person-lines">${p.lines.map((id) => `<i title="${tx(byId(LINES, id).title)}" class="fa-solid ${byId(LINES, id).icon}"></i>`).join("")}</span></div>
+    <h4 class="person-name">${p.name}</h4>
+    ${avatar(p, "av-p")}
+    <span class="role">${tx(p.role)}</span>
+    <div class="person-info">
+      <p class="bio">${tx(p.bio)}</p>
+      ${p.focus ? `<p class="focus-line"><strong>${tr("d_focus")}:</strong> ${tx(p.focus)}</p>` : ""}
+    </div>
+    <div class="person-links">
+      ${lattesBtn(p)}
+      <span class="person-stat" title="${tr("d_pubs")}"><i class="fa-regular fa-file-lines"></i> ${n}</span>
+      <span class="person-lines">${p.lines.map((id) => `<i title="${tx(byId(LINES, id).title)}" class="fa-solid ${byId(LINES, id).icon}"></i>`).join("")}</span>
+    </div>
   </div>`;
 }
 function renderTeam() {
   const L = PEOPLE.find((p) => p.group === "leader");
-  const group = (g) => PEOPLE.filter((p) => p.group === g).map(personCard).join("");
+  const group = (g) => sortAlpha(PEOPLE.filter((p) => p.group === g)).map(personCard).join("");
   $("#leader").innerHTML = `<div class="leader-card" role="button" tabindex="0" onclick="openDrawer('person','${L.id}')">
     ${avatar(L, "av-l")}
     <div class="text-center md:text-left flex-1">
@@ -143,18 +159,33 @@ function renderTeam() {
   $("#grid-researchers").innerHTML = group("researcher");
   $("#grid-students").innerHTML = group("student");
   $("#grid-tech").innerHTML = group("tech");
-  $("#grid-collab").innerHTML = COLLABORATORS.map(([n, i]) => `<div class="collab-card"><div class="collab-ico"><i class="fa-solid fa-user-tie"></i></div>
-    <h5>${n}</h5><span>${i}</span></div>`).join("");
-  $("#alumni-post").innerHTML = ALUMNI_POST.map(([n, d]) => `<li><i class="fa-solid fa-user-graduate"></i><span><strong>${n}</strong> - ${tx(d)}</span></li>`).join("");
-  $("#alumni-grad").innerHTML = ALUMNI_GRAD.map(([n, d]) => `<li><i class="fa-solid fa-certificate"></i><span><strong>${n}</strong> - ${lang === "pt" ? "Engenheiro(a)" : "Engineer"} (${d})</span></li>`).join("");
+  $("#grid-undergrads").innerHTML = sortAlpha(UNDERGRADS_ONGOING).map((u) => `
+    <div class="undergrad-item"><i class="fa-solid fa-graduation-cap"></i>
+      <div><strong>${u.name}</strong> <span class="ug-meta">(${u.inst} · ${u.year})</span>
+      <p>${u.topic}</p></div></div>`).join("");
+  $("#grid-collab").innerHTML = INSTITUTIONS.map((inst) => `
+    <div class="inst-card">
+      ${inst.logo
+        ? `<img src="./${inst.logo}" alt="${inst.name}" class="inst-logo">`
+        : `<div class="inst-placeholder"><i class="fa-regular fa-building"></i><span>${tr("logo_placeholder")}</span></div>`}
+      <h5>${inst.name}</h5>
+      <span>${tx(inst.sub)}</span>
+    </div>`).join("");
+  $("#alumni-post").innerHTML = ALUMNI_POST.map(([n, d]) => `<li><i class="fa-solid fa-user-graduate"></i><span><strong>${n}</strong> — ${tx(d)}</span></li>`).join("");
+  $("#alumni-grad").innerHTML = ALUMNI_GRAD.map(([n, d]) => `<li><i class="fa-solid fa-certificate"></i><span><strong>${n}</strong> — ${tx(d)}</span></li>`).join("");
 }
 
 function renderPubs() {
-  $("#pub-tabs").innerHTML = PUB_TABS.map((t) =>
-    `<button onclick="switchTab('${t}')" class="tab ${t === activeTab ? "tab-active" : ""}">${tr("tab_" + t)}</button>`).join("");
+  $("#pub-tabs").innerHTML = PUB_TABS.map((t) => {
+    const count = PUBLICATIONS.filter((p) => p.type === t).length;
+    return `<button onclick="switchTab('${t}')" class="tab ${t === activeTab ? "tab-active" : ""}">${tr("tab_" + t)} <span class="tab-count">${count}</span></button>`;
+  }).join("");
   const list = PUBLICATIONS.filter((p) => p.type === activeTab).sort((a, b) => b.year - a.year);
   $("#pub-list").innerHTML = list.length ? list.map((p) => pubCard(p)).join("")
     : `<div class="text-center py-12 text-slate-400 italic">${tr("empty_" + activeTab)}</div>`;
+  const rg = SOCIALS.find((s) => s.name === "ResearchGate");
+  const moreLink = $("#pubs-more-link");
+  if (moreLink) moreLink.href = (rg && rg.url) ? rg.url : "https://www.researchgate.net/";
 }
 function switchTab(t) { activeTab = t; renderPubs(); }
 
@@ -188,7 +219,7 @@ function drawerContent(kind, id) {
       ${section(tr("d_pubs"), "fa-file-lines", pubs.length ? pubs.map((x) => pubCard(x, true)).join("") : empty("empty_pubs"), pubs.length)}
       </div>`;
   }
-  const pr = byId(PROJECTS, id), ppl = PEOPLE.filter((p) => p.projects.includes(id));
+  const pr = byId(PROJECTS, id), ppl = sortAlpha(PEOPLE.filter((p) => p.projects.includes(id)));
   return `<div class="d-hero"><span class="d-kicker">${pr.status === "ongoing" ? tr("proj_ongoing") : tr("proj_finished")} · ${tx(pr.period)}</span>
       <h2>${pr.name}</h2><p>${tx(pr.desc)}</p></div>
     <div class="d-body">
@@ -239,4 +270,3 @@ $("#socials").innerHTML = SOCIALS.map((s) => s.url
   : `<span class="off" title="${s.name} (em breve)"><i class="${s.icon}"></i></span>`).join("");
 $("#year").textContent = new Date().getFullYear();
 setLanguage(lang);
-

@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-br">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LabGeo-ITA | Laboratório de Geomática do ITA</title>
-  <meta name="description" content="LabGeo-ITA: aplicações de geociências na Engenharia Civil-Aeronáutica — sensoriamento remoto, geotecnia, hidrologia, ecologia e modelagem geoespacial.">
+  <meta name="description" content="LabGeo-ITA: aplicações de geociências na Engenharia Civil-Aeronáutica — sensoriamento remoto, geotecnia, hidrologia, ecologia, glaciologia e modelagem geoespacial.">
   <link rel="icon" href="./logo_labgeo.png">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,7 +38,7 @@
       <div class="hero-logo"><img src="./logo_labgeo.png" alt="LabGeo-ITA"></div><br>
       <div class="hero-badge"><i class="fa-solid fa-location-dot"></i> ITA • SÃO JOSÉ DOS CAMPOS</div>
       <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">
-        <span data-i18n="hero_title1">Transformando o Geoespacial em</span><br>
+        <span data-i18n="hero_title1">Transformando Dados Geoespaciais em</span><br>
         <span class="grad-gold" data-i18n="hero_title2">Aplicações em Ecologia, Eng. Civil e de Transportes</span>
       </h1>
       <div class="flex flex-col sm:flex-row justify-center gap-4">
@@ -77,8 +77,11 @@
         <h3 class="sub-title bar-l" data-i18n="title_tech"></h3>
         <div id="grid-tech" class="team-grid"></div>
 
+        <h3 class="sub-title bar-l" data-i18n="title_undergrads"></h3>
+        <div id="grid-undergrads" class="undergrad-list"></div>
+
         <h3 class="sub-title bar-l" data-i18n="title_collaborators"></h3>
-        <div id="grid-collab" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"></div>
+        <div id="grid-collab" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-5"></div>
 
         <h3 class="sub-title bar-l" data-i18n="title_alumni"></h3>
         <div class="alumni"><div class="grid md:grid-cols-2 gap-8">
@@ -91,10 +94,10 @@
     <section id="publicacoes" class="sec sec-ice">
       <div class="max-w-6xl mx-auto">
         <div class="sec-title"><h2 data-i18n="pubs_title"></h2><div class="bar"></div></div>
-        <div id="pub-tabs" class="flex flex-wrap justify-center gap-2 md:gap-4 mb-10"></div>
+        <div id="pub-tabs" class="flex flex-wrap justify-center gap-3 md:gap-4 mb-10"></div>
         <div id="pub-list"></div>
         <div class="mt-10 text-center">
-          <a href="https://scholar.google.com/" target="_blank" rel="noopener" class="text-sm font-bold text-[#0f2a5c] hover:underline" data-i18n="view_more"></a>
+          <a id="pubs-more-link" href="https://www.researchgate.net/" target="_blank" rel="noopener" class="text-sm font-bold text-[#0f2a5c] hover:underline" data-i18n="view_more"></a>
         </div>
       </div>
     </section>
@@ -147,5 +150,3 @@
   <script src="./app.js"></script>
 </body>
 </html>
-
-
