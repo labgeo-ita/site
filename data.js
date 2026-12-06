@@ -1,4 +1,4 @@
-﻿/* =====================================================================
+/* =====================================================================
    LabGeo-ITA — base de dados do site
    Edite este arquivo para atualizar pesquisadores, linhas, projetos,
    instituições parceiras, alumni e publicações.
@@ -67,10 +67,12 @@ const PEOPLE = [
     focus: { pt: "Seleção de sítios aeroportuários, mitigação de riscos de inundação e monitoramento ambiental.", en: "Airport site selection, flood-risk mitigation, and environmental monitoring." },
     lines: ["l1", "l2", "l4", "l5"], projects: ["mesaa", "lessonia", "mesa", "elos"] },
 
-  { id: "gabriela", group: "researcher", name: "Dra. Gabriela P. R. Banon", short: "Gabriela Banon", photo: "gabriela.gif", lattes: "7642443072435520",
+  { id: "gabriela", group: "researcher", name: "Dra. Gabriela Paola Ribeiro Banon", short: "Gabriela Banon", photo: "GPRB.jpg", lattes: "7642443072435520",
     role: { pt: "Pesquisadora Colaboradora (ITA)", en: "Collaborating Researcher (ITA)" },
-    bio: { pt: "<strong>Formação:</strong> Doutora em Medicina Veterinária (USP).<br><strong>Áreas de Interesse:</strong> Sensoriamento remoto aplicado à conservação, Modelagem de Distribuição de Espécies.",
-           en: "<strong>Background:</strong> PhD in Veterinary Medicine (USP).<br><strong>Interest Areas:</strong> Remote sensing applied to conservation, Species Distribution Modeling." },
+    bio: { pt: "<strong>Formação:</strong> Pós-doutorado em Sensoriamento Remoto (INPE). Doutorado em Medicina Veterinária (USP).<br><strong>Áreas de Interesse:</strong> Ecologia do movimento, Ecologia espacial, Modelagem ecológica, Conservação da fauna.",
+           en: "<strong>Background:</strong> Postdoctoral Fellow in Remote Sensing (INPE). PhD in Veterinary Medicine (USP).<br><strong>Interest Areas:</strong> Movement ecology, Spatial ecology, Ecological modeling, Wildlife conservation." },
+    focus: { pt: "A onça-parda como engenheira de ecossistemas: potencial para a restauração da paisagem e de serviços ecossistêmicos.",
+             en: "The puma as an ecosystem engineer: potential for landscape restoration and ecosystem services." },
     lines: ["l4"], projects: ["elos"] },
 
   { id: "kaian", group: "researcher", name: "Dr. Kaian Shahateet", short: "Kaian Shahateet", photo: "kaian.gif", lattes: "5247004527593247",
@@ -456,8 +458,8 @@ const PUBLICATIONS = [
 
   { year: 2019, type: "scientific", kind: "journal",
     title: "Predicting suitable nesting sites for the Black caiman (Melanosuchus niger Spix 1825) in the Central Amazon basin.",
-    authorsText: "Banon, G. P. R.; Banon, G. F.; Villamarin, F.; Arraut, E. M.; Moulatlet, G.; Rennó, C. D.; Banon, L. C.; Marioni, B.; Novo, E. M. L. M.",
-    venue: "Neotropical Biodiversity",
+    authorsText: "Banon, G. P. R.; Banon, G. J. F.; Villamarín, F.; Arraut, E. M.; Moulatlet, G. M.; Rennó, C. D.; Banon, L. C.; Marioni, B.; Novo, E. M. L. M.",
+    venue: "Neotropical Biodiversity, v. 5, n. 1, p. 47–59",
     authors: ["gabriela", "eduardo"], lines: ["l4"],
     url: "https://doi.org/10.1080/23766808.2019.1646066" },
 
