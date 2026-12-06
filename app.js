@@ -1,4 +1,4 @@
-﻿/* LabGeo-ITA — renderização da interface a partir de data.js */
+/* LabGeo-ITA — renderização da interface a partir de data.js */
 
 const UI = {
   pt: {
